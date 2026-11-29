@@ -1,0 +1,5 @@
+{
+  "format": "log",
+  "maxExcerptLines": 6,
+  "text": "Running test suite...\nok 1 - parses config\nnot ok 2 - rejects expired session token\n  ---\n  AssertionError [ERR_ASSERTION]: Expected 401, got 200\n    at checkSession (test/session.test.mjs:24:5)\n  ...\nRunning cleanup...\nError: cleanup failed on temp folder\nProcess exited with code 1"
+}

@@ -1,0 +1,9 @@
+{
+  "query": { "start": "2026-01-01T00:00:00Z", "end": "2026-01-01T01:00:00Z" },
+  "firstToken": "p1",
+  "expectedRecordIds": ["r1", "r2", "r3", "r4"],
+  "pages": [
+    { "token": "p1", "next": "p2", "records": [{ "id": "r1", "time": "2026-01-01T00:05:00Z" }, { "id": "r2", "time": "2026-01-01T00:10:00Z" }] },
+    { "token": "p3", "next": null, "terminal": true, "records": [{ "id": "r4", "time": "2026-01-01T00:50:00Z" }] }
+  ]
+}

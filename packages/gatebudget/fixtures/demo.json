@@ -1,0 +1,1 @@
+{"schemaVersion":1,"paths":[{"role":"checkout","volumeId":"host:D"},{"role":"temp","volumeId":"host:D"},{"role":"cache","volumeId":"host:D"}],"volumes":[{"id":"host:D","freeBytes":27,"reserveBytes":26,"peakBytes":6}]}

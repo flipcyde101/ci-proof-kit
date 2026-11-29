@@ -1,0 +1,14 @@
+{
+  "name": "gitlink-readback",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare supplied Git submodule pointers with observed nested checkout revisions.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/gitlink-readback.test.mjs\""
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ci-artifact-wiring",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Resolve supplied artifact producers and consumers by job and matrix cell.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/ci-artifact-wiring.test.mjs\""
+  },
+  "license": "MIT"
+}

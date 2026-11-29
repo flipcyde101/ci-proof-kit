@@ -1,0 +1,45 @@
+{
+  "required": [
+    "win-smoke"
+  ],
+  "obligations": [
+    {
+      "os": "linux",
+      "suite": "unit"
+    },
+    {
+      "os": "windows",
+      "suite": "smoke"
+    },
+    {
+      "os": "macos",
+      "suite": "smoke"
+    }
+  ],
+  "cases": [
+    {
+      "id": "win-smoke",
+      "axes": {
+        "os": "windows",
+        "suite": "smoke"
+      },
+      "seconds": 240
+    },
+    {
+      "id": "linux-unit-fast",
+      "axes": {
+        "os": "linux",
+        "suite": "unit"
+      },
+      "seconds": 25
+    },
+    {
+      "id": "linux-unit-slow",
+      "axes": {
+        "os": "linux",
+        "suite": "unit"
+      },
+      "seconds": 90
+    }
+  ]
+}

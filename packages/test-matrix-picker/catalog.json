@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "test-matrix-picker",
+      "name": "Test Matrix Picker",
+      "lane": "W4",
+      "type": "workflow",
+      "input": "{cases:[{id,axes,seconds}],required:[string],obligations:[object]}",
+      "output": "Keep mandatory cases, then greedily cover explicit axis obligations with reproducible tie-breaks; list uncovered obligations.",
+      "accept": "An explicitly required Windows lane stays selected even when cheaper Linux can cover a separate obligation.",
+      "reuse": "Factory select-tests and Run Budget"
+    }
+  ]
+}

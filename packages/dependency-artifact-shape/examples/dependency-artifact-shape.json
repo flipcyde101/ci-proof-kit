@@ -1,0 +1,4 @@
+{
+  "raw": { "name": "@demo/tool", "version": "1.2.0", "bin": "./cli/run.js", "main": "./lib/index.js", "dependencies": { "left": "^1.0.0" } },
+  "normalized": { "name": "@demo/tool", "version": "1.2.0", "bin": { "tool": "cli/run.js" }, "main": "lib/index.js", "dependencies": { "left": "^1.0.0" } }
+}

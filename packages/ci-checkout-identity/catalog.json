@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ci-checkout-identity",
+    "rank": 2,
+    "bottleneck": "Compare a PR head with the observed CI checkout and verify a merge ref against its supplied base.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Compare a PR head with the observed CI checkout and verify a merge ref against its supplied base."
+  }
+]

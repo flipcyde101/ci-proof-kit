@@ -1,0 +1,14 @@
+{
+  "name": "bundle-base-proof",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check supplied bundle prerequisite availability separately from readiness for the requested comparison base.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/bundle-base-proof.test.mjs\""
+  },
+  "license": "MIT"
+}

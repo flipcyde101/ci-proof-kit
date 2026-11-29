@@ -1,0 +1,21 @@
+{
+  "before": {
+    "flags": ["--input", "--json", "--legacy-format"],
+    "exitCodes": { "0": "ok", "2": "input-error" },
+    "fields": {
+      "schemaVersion": "number",
+      "result.summary": "string",
+      "result.count": "number"
+    }
+  },
+  "after": {
+    "flags": ["--input", "--json", "--verbose"],
+    "exitCodes": { "0": "ok", "2": "input-error" },
+    "fields": {
+      "schemaVersion": "number",
+      "result.summary": "string",
+      "result.count": "string",
+      "result.warnings": "array"
+    }
+  }
+}

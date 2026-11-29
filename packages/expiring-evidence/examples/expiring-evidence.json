@@ -1,0 +1,50 @@
+{
+  "now": "2026-11-27T16:00:00Z",
+  "horizonSeconds": 172800,
+  "claims": [
+    {
+      "id": "claim-closed-expiring",
+      "open": false,
+      "artifactIds": [
+        "art-closed-tomorrow"
+      ]
+    },
+    {
+      "id": "claim-open-redundant",
+      "open": true,
+      "artifactIds": [
+        "art-expiring-tomorrow",
+        "art-surviving-next-week"
+      ]
+    },
+    {
+      "id": "claim-open-sole-proof",
+      "open": true,
+      "artifactIds": [
+        "art-sole-tomorrow"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "art-closed-tomorrow",
+      "expiresAt": "2026-11-28T10:00:00Z",
+      "rebuild": "lab-packet:closed-archive"
+    },
+    {
+      "id": "art-expiring-tomorrow",
+      "expiresAt": "2026-11-28T12:00:00Z",
+      "rebuild": "lab-packet:short-smoke"
+    },
+    {
+      "id": "art-surviving-next-week",
+      "expiresAt": "2026-12-05T16:00:00Z",
+      "rebuild": "lab-packet:weekly-bundle"
+    },
+    {
+      "id": "art-sole-tomorrow",
+      "expiresAt": "2026-11-28T16:00:00Z",
+      "rebuild": "lab-packet:win-acceptance-smoke"
+    }
+  ]
+}

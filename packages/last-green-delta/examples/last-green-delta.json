@@ -1,0 +1,35 @@
+{
+  "current": {
+    "source": "git:main@f4e2a10",
+    "lock": "sha256:lock-2026-11-27",
+    "image": "mcr.microsoft.com/windows/servercore:ltsc2025",
+    "command": "node scripts/verify-lanes.mjs --lanes W3",
+    "lane": "windows-x64"
+  },
+  "passing": [
+    {
+      "at": "2026-11-27T09:15:00Z",
+      "source": "git:main@f4e2a10",
+      "lock": "sha256:lock-2026-11-27",
+      "image": "ubuntu:24.04",
+      "command": "node scripts/verify-lanes.mjs --lanes W3",
+      "lane": "linux-x64"
+    },
+    {
+      "at": "2026-11-27T06:00:00Z",
+      "source": "git:main@f4e2a10",
+      "lock": "sha256:lock-2026-11-20",
+      "image": "mcr.microsoft.com/windows/servercore:ltsc2022",
+      "command": "node scripts/verify-lanes.mjs --lanes W3",
+      "lane": "windows-x64"
+    },
+    {
+      "at": "2026-11-26T06:00:00Z",
+      "source": "git:main@c119001",
+      "lock": "sha256:lock-2026-11-18",
+      "image": "mcr.microsoft.com/windows/servercore:ltsc2022",
+      "command": "node scripts/verify-lanes.mjs --lanes W3",
+      "lane": "windows-x64"
+    }
+  ]
+}

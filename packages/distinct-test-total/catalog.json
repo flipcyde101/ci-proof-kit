@@ -1,0 +1,9 @@
+[
+  {
+    "id": "distinct-test-total",
+    "rank": 15,
+    "bottleneck": "Deduplicate stable test IDs across comparable runs and keep count-only runs separate.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Deduplicate stable test IDs across comparable runs and keep count-only runs separate."
+  }
+]

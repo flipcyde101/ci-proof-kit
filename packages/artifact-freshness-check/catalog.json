@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "artifact-freshness-check",
+      "name": "Artifact Freshness Check",
+      "lane": "W4",
+      "type": "workflow",
+      "input": "{run:{id,startedAt},artifacts:[{path,digest,previousDigest,producedAt,runId}]}",
+      "output": "Assess generation evidence on each path independent of whether bytes changed.",
+      "accept": "Identical bytes from this run pass. A prior run ID cannot satisfy freshness.",
+      "reuse": "Result Markers and Lab Packet Check"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "scope": "synthetic parser suite",
+  "required": ["parser::a", "parser::b", "parser::c", "parser::d", "parser::e", "parser::f", "parser::g", "parser::h", "parser::i"],
+  "collected": ["parser::a", "parser::b", "parser::c", "parser::d", "parser::e", "parser::f", "parser::g", "parser::h"],
+  "exitCode": 0
+}

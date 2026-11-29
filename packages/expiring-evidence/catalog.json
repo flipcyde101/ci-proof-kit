@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "expiring-evidence",
+      "name": "Expiring Evidence",
+      "lane": "W1",
+      "type": "workflow",
+      "input": "{now,horizonSeconds,claims:[{id,open,artifactIds}],artifacts:[{id,expiresAt,rebuild}]}",
+      "output": "Find open claims that lose their last available artifact inside the horizon; show regeneration reference.",
+      "accept": "One unopened or redundant artifact is quiet. An open sole proof expiring tomorrow is flagged.",
+      "reuse": "Lab Packet Check"
+    }
+  ]
+}

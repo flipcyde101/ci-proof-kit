@@ -1,0 +1,14 @@
+{
+  "name": "log-page-proof",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check captured log pagination, time window and expected record IDs for incomplete exports.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/log-page-proof.test.mjs\""
+  },
+  "license": "MIT"
+}

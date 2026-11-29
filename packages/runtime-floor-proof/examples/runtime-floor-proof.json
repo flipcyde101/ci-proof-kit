@@ -1,0 +1,8 @@
+{
+  "declared": { "node": ">=20" },
+  "testedVersions": ["20.0.0", "24.1.0"],
+  "dependencies": [
+    { "name": "synthetic-parser", "engines": ">=18", "added": false },
+    { "name": "synthetic-stream-kit", "engines": ">=22.0.0", "added": true }
+  ]
+}

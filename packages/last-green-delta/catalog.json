@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "last-green-delta",
+      "name": "Last Green Delta",
+      "lane": "W3",
+      "type": "workflow",
+      "input": "{current:{source,lock,image,command,lane},passing:[{at,source,lock,image,command,lane}]}",
+      "output": "Select most recent comparable lane and list changed evidence fields separately.",
+      "accept": "An unrelated newer Linux pass is excluded from a Windows comparison. Image and lock drift both appear.",
+      "reuse": "PRPulse and ReproKit compatible history"
+    }
+  ]
+}

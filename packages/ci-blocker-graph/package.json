@@ -1,0 +1,14 @@
+{
+  "name": "ci-blocker-graph",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Trace captured CI jobs to evidenced prerequisites, approval gates and failures.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/ci-blocker-graph.test.mjs\""
+  },
+  "license": "MIT"
+}

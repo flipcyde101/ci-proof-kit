@@ -1,0 +1,9 @@
+[
+  {
+    "id": "test-collection-receipt",
+    "rank": 1,
+    "bottleneck": "Compare a pinned test list with observed collection and identify missing or duplicate tests.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Compare a pinned test list with observed collection and identify missing or duplicate tests."
+  }
+]

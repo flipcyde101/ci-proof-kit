@@ -1,0 +1,7 @@
+{
+  "invocations": [
+    { "id": "full-run", "suite": "synthetic-suite", "idRange": { "prefix": "case-", "from": 1, "to": 545 }, "reportedCount": 545 },
+    { "id": "focused-run", "suite": "synthetic-suite", "idRange": { "prefix": "case-", "from": 100, "to": 156 }, "reportedCount": 57 },
+    { "id": "summary-only", "suite": "other-suite", "reportedCount": 12 }
+  ]
+}

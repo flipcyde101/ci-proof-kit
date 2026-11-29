@@ -1,0 +1,14 @@
+{
+  "name": "ci-checkout-identity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare a PR head with the observed CI checkout and verify a merge ref against its supplied base.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/ci-checkout-identity.test.mjs\""
+  },
+  "license": "MIT"
+}

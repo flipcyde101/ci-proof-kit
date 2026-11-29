@@ -1,0 +1,9 @@
+[
+  {
+    "id": "pack-entry-reach",
+    "rank": 8,
+    "bottleneck": "Check that literal package entry points target files in a captured archive.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Check that literal package entry points target files in a captured archive."
+  }
+]

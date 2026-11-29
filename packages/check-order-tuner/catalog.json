@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "check-order-tuner",
+      "name": "Check Order Tuner",
+      "lane": "W3",
+      "type": "workflow",
+      "input": "{checks:[{id,durationSeconds,failures,observedRuns,requires:[string]}]}",
+      "output": "Propose a stable dependency-valid order prioritizing observed cheap failures; retain all check IDs.",
+      "accept": "A cheap independent failing check moves up. A dependency remains first and a cycle is reported.",
+      "reuse": "Factory test lanes"
+    }
+  ]
+}

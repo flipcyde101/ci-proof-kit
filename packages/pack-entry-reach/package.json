@@ -1,0 +1,14 @@
+{
+  "name": "pack-entry-reach",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check that literal package entry points target files in a captured archive.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/pack-entry-reach.test.mjs\""
+  },
+  "license": "MIT"
+}

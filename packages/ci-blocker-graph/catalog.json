@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ci-blocker-graph",
+    "rank": 6,
+    "bottleneck": "Trace captured CI jobs to evidenced prerequisites, approval gates and failures.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Trace captured CI jobs to evidenced prerequisites, approval gates and failures."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "test-collection-receipt",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare a pinned test list with observed collection and identify missing or duplicate tests.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/test-collection-receipt.test.mjs\""
+  },
+  "license": "MIT"
+}

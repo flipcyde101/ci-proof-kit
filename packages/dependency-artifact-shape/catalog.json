@@ -1,0 +1,9 @@
+[
+  {
+    "id": "dependency-artifact-shape",
+    "rank": 14,
+    "bottleneck": "Compare supported package manifest fields against normalized metadata from a supplied artifact.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Compare supported package manifest fields against normalized metadata from a supplied artifact."
+  }
+]

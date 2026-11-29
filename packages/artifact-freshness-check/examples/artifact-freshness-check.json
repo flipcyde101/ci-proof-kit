@@ -1,0 +1,36 @@
+{
+  "run": {
+    "id": "run-2026-11-27-04",
+    "startedAt": "2026-11-27T16:00:00Z"
+  },
+  "artifacts": [
+    {
+      "path": "dist/bundle-manifest.json",
+      "digest": "sha256:aaaa1111",
+      "previousDigest": "sha256:aaaa1111",
+      "producedAt": "2026-11-27T16:01:12Z",
+      "runId": "run-2026-11-27-04"
+    },
+    {
+      "path": "dist/release-notes.md",
+      "digest": "sha256:bbbb2222",
+      "previousDigest": "sha256:bbbb1111",
+      "producedAt": "2026-11-27T16:01:45Z",
+      "runId": "run-2026-11-27-04"
+    },
+    {
+      "path": "dist/sbom.json",
+      "digest": "sha256:cccc3333",
+      "previousDigest": "sha256:cccc2222",
+      "producedAt": "2026-11-27T15:40:00Z",
+      "runId": "run-2026-11-27-03"
+    },
+    {
+      "path": "dist/checksums.txt",
+      "digest": "sha256:dddd4444",
+      "previousDigest": null,
+      "producedAt": null,
+      "runId": "run-2026-11-27-04"
+    }
+  ]
+}

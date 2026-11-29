@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "readme-rehearsal",
+      "name": "README Rehearsal",
+      "lane": "G1",
+      "type": "general",
+      "input": "{markdown,observations:[{id,command,exit,output}],expected:[{id,contains}]}",
+      "output": "Compare opted-in marked shell examples against explicit local execution receipts and mark missing evidence unrun. Provide an optional fixed allowlist runner for harmless Node version/help checks in scratch only.",
+      "accept": "A wrong stdout or unmatched command points to the source line. An arbitrary shell block never executes."
+    }
+  ]
+}

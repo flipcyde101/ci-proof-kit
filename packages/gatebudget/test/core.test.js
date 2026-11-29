@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluateGate} from '../src/core.js';
+const sample=(free=27)=>({schemaVersion:1,paths:['checkout','temp','cache'].map(role=>({role,volumeId:'host:D'})),volumes:[{id:'host:D',freeBytes:free,reserveBytes:26,peakBytes:6}]});
+test('shared volume counted once and blocked',()=>{const r=evaluateGate(sample());assert.equal(r.state,'BLOCKED');assert.equal(r.volumes.length,1);assert.equal(r.volumes[0].shortfallBytes,5);});
+test('exact capacity fits',()=>assert.equal(evaluateGate(sample(32)).state,'FITS'));
+test('missing temp unknown',()=>{const s=sample(32);s.paths[1].volumeId=null;assert.equal(evaluateGate(s).state,'UNKNOWN');});
+test('host failure overrides guest capacity',()=>{const s=sample(32);s.paths[1].volumeId='guest:D';s.volumes.push({id:'guest:D',freeBytes:100,reserveBytes:0,peakBytes:1});s.volumes[0]={id:'host:D',freeBytes:4,reserveBytes:4,peakBytes:1};assert.equal(evaluateGate(s).state,'BLOCKED');});
+test('missing measurement unknown',()=>{const s=sample();s.volumes=[];assert.equal(evaluateGate(s).state,'UNKNOWN');});
+for(const [name,mutate] of Object.entries({duplicateRole:s=>s.paths.push(s.paths[0]),unknownRole:s=>s.paths[0].role='other',duplicateVolume:s=>s.volumes.push(s.volumes[0]),overflow:s=>s.volumes[0].peakBytes=Number.MAX_SAFE_INTEGER,negative:s=>s.volumes[0].freeBytes=-1,unsafe:s=>s.volumes[0].freeBytes=1.5,version:s=>s.schemaVersion=2}))test(name,()=>{const s=sample();mutate(s);assert.throws(()=>evaluateGate(s));});

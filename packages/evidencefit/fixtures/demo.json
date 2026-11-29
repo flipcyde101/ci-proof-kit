@@ -1,0 +1,1 @@
+{"schemaVersion":1,"receipts":[{"id":"r1","revision":"head","environment":"Electron","scenario":"dictation","runId":"run1","status":"PASS"}],"claims":[{"id":"dictation","revision":"head","requirements":[{"environment":"Electron","scenario":"dictation"}],"sameRun":true}]}

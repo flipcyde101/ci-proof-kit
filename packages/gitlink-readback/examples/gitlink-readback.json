@@ -1,0 +1,16 @@
+{
+  "scope": { "paths": ["ghostty", "vendor/zig"] },
+  "parent": {
+    "expected_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "observed_head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "expected": [
+    { "path": "ghostty", "commit": "1111111111111111111111111111111111111111" },
+    { "path": "vendor/zig", "commit": "3333333333333333333333333333333333333333" },
+    { "path": "docs-site", "commit": "4444444444444444444444444444444444444444" }
+  ],
+  "observed": [
+    { "path": "ghostty", "head": "2222222222222222222222222222222222222222" },
+    { "path": "vendor/zig", "head": "3333333333333333333333333333333333333333" }
+  ]
+}

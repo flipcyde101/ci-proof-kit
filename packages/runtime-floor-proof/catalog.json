@@ -1,0 +1,9 @@
+[
+  {
+    "id": "runtime-floor-proof",
+    "rank": 12,
+    "bottleneck": "Check the exact declared Node version floor and captured versions against supplied dependency ranges.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Check the exact declared Node version floor and captured versions against supplied dependency ranges."
+  }
+]

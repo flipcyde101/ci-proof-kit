@@ -1,0 +1,27 @@
+{
+  "markdown": "# Toolkit Quickstart\n\n```sh rehearsal id=node-version\nnode --version\n```\n\n```powershell rehearsal id=cli-list\nnode cli.mjs --list\n```\n\n```sh rehearsal id=pending-check\nnode --help\n```\n\n```bash\necho arbitrary-block-is-never-run\n```\n",
+  "observations": [
+    {
+      "id": "node-version",
+      "command": "node --version",
+      "exit": 0,
+      "output": "v24.0.0\n"
+    },
+    {
+      "id": "cli-list",
+      "command": "node cli.mjs --list",
+      "exit": 0,
+      "output": "runway-fit  workflow  present\nproof-card  general  present\n"
+    }
+  ],
+  "expected": [
+    {
+      "id": "node-version",
+      "contains": "v24."
+    },
+    {
+      "id": "cli-list",
+      "contains": "proof-card"
+    }
+  ]
+}

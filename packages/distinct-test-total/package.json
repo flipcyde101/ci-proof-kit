@@ -1,0 +1,14 @@
+{
+  "name": "distinct-test-total",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deduplicate stable test IDs across comparable runs and keep count-only runs separate.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/distinct-test-total.test.mjs\""
+  },
+  "license": "MIT"
+}

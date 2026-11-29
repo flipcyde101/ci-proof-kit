@@ -1,0 +1,9 @@
+[
+  {
+    "id": "bundle-base-proof",
+    "rank": 17,
+    "bottleneck": "Check supplied bundle prerequisite availability separately from readiness for the requested comparison base.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Check supplied bundle prerequisite availability separately from readiness for the requested comparison base."
+  }
+]

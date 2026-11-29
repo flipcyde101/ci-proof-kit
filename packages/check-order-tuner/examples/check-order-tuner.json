@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "id": "integration-suite",
+      "durationSeconds": 90,
+      "failures": 1,
+      "observedRuns": 12,
+      "requires": ["build-bundle"]
+    },
+    {
+      "id": "build-bundle",
+      "durationSeconds": 18,
+      "failures": 0,
+      "observedRuns": 12,
+      "requires": []
+    },
+    {
+      "id": "schema-lint",
+      "durationSeconds": 2,
+      "failures": 4,
+      "observedRuns": 12,
+      "requires": []
+    },
+    {
+      "id": "unit-smoke",
+      "durationSeconds": 4,
+      "failures": 2,
+      "observedRuns": 12,
+      "requires": ["build-bundle"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "compatibility-snapshot",
+      "name": "Compatibility Snapshot",
+      "lane": "G4",
+      "type": "general",
+      "input": "{before:{flags,exitCodes,fields},after:{flags,exitCodes,fields}}",
+      "output": "Compare observed public flags, exit codes, and JSON field types, separating breaking and additive changes.",
+      "accept": "A removed flag and changed field type break compatibility. Adding a field is reported separately."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "log-page-proof",
+    "rank": 4,
+    "bottleneck": "Check captured log pagination, time window and expected record IDs for incomplete exports.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Check captured log pagination, time window and expected record IDs for incomplete exports."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "first-failure",
+      "name": "First Failure",
+      "lane": "G1",
+      "type": "general",
+      "input": "{format:'log'|'junit',text,maxExcerptLines?}",
+      "output": "Return earliest supported failure with source lines, excerpt, and attribution or unknown. Parse a bounded JUnit subset and reject unsafe XML declarations.",
+      "accept": "A test error before cleanup is reported first. A success-only log stays unresolved or green according to available evidence."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "gitlink-readback",
+    "rank": 16,
+    "bottleneck": "Compare supplied Git submodule pointers with observed nested checkout revisions.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Compare supplied Git submodule pointers with observed nested checkout revisions."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "jobs": [
+    { "id": "lint", "state": "success" },
+    { "id": "fork-approval", "state": "action_required" },
+    { "id": "unit", "state": "skipped", "needs": ["fork-approval"] },
+    { "id": "integration", "state": "skipped", "needs": ["unit"] },
+    { "id": "docs", "state": "success", "needs": ["lint"] }
+  ]
+}

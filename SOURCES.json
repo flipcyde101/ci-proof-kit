@@ -1,0 +1,120 @@
+[
+  {
+    "tool": "artifact-freshness-check",
+    "repo": "https://github.com/flipcyde101/artifact-freshness-check",
+    "commit": "26199df0e856a1da7b7f4876894b146836659247"
+  },
+  {
+    "tool": "bundle-base-proof",
+    "repo": "https://github.com/flipcyde101/bundle-base-proof",
+    "commit": "c44003c52b7267c1e7ddf043545ac6259ca36061"
+  },
+  {
+    "tool": "check-order-tuner",
+    "repo": "https://github.com/flipcyde101/check-order-tuner",
+    "commit": "ec7892fbc1258aa63214b0aece7cbd017e6a8506"
+  },
+  {
+    "tool": "ci-artifact-wiring",
+    "repo": "https://github.com/flipcyde101/ci-artifact-wiring",
+    "commit": "4ab78a1c638e8cd4b944e2ae6193bd58b48041c1"
+  },
+  {
+    "tool": "ci-blocker-graph",
+    "repo": "https://github.com/flipcyde101/ci-blocker-graph",
+    "commit": "5b765708164e6b30c64e6cbada98f008277d8bbb"
+  },
+  {
+    "tool": "ci-checkout-identity",
+    "repo": "https://github.com/flipcyde101/ci-checkout-identity",
+    "commit": "ebd2891f3a30406d2703b291ff36148abf1dbc47"
+  },
+  {
+    "tool": "compatibility-snapshot",
+    "repo": "https://github.com/flipcyde101/compatibility-snapshot",
+    "commit": "acf34c7b55807f3ab670fa622765663e1ac17f69"
+  },
+  {
+    "tool": "dependency-artifact-shape",
+    "repo": "https://github.com/flipcyde101/dependency-artifact-shape",
+    "commit": "4b1560174ee31561a547baf7ea6b6ea9a6964873"
+  },
+  {
+    "tool": "distinct-test-total",
+    "repo": "https://github.com/flipcyde101/distinct-test-total",
+    "commit": "79c6f1f5607517b0e0cf10fb3f5d37da702418e0"
+  },
+  {
+    "tool": "evidencefit",
+    "repo": "https://github.com/flipcyde101/evidencefit",
+    "commit": "cc4191f0891019e31010cad662c9484ef04433d3",
+    "branch": "work/factory-ci-coverage-20261128"
+  },
+  {
+    "tool": "expiring-evidence",
+    "repo": "https://github.com/flipcyde101/expiring-evidence",
+    "commit": "0bb27a7acbf31942ca06a3d997a4cb2d8d57fbb9",
+    "factory": {
+      "monorepo": "dev-toolkit-expansion-60",
+      "branch": "work/factory-rehearsal-delivery-proofs-20261128",
+      "commit": "e022125f38d214702ac690da8639407f924a0f18",
+      "note": "local monorepo branch; not on GitHub"
+    }
+  },
+  {
+    "tool": "first-failure",
+    "repo": "https://github.com/flipcyde101/first-failure",
+    "commit": "700773ce5c1d8c5936cb1ce12d3de6fd191dddd4"
+  },
+  {
+    "tool": "gatebudget",
+    "repo": "https://github.com/flipcyde101/gatebudget",
+    "commit": "27901d9937f44aa4e1490d192a3be15071c23943"
+  },
+  {
+    "tool": "gitlink-readback",
+    "repo": "https://github.com/flipcyde101/gitlink-readback",
+    "commit": "459d385423a38bddcb1d984db86df008c6463c2b"
+  },
+  {
+    "tool": "last-green-delta",
+    "repo": "https://github.com/flipcyde101/last-green-delta",
+    "commit": "f1291621907bae07a7cd1be6781c8a3c8fa9a761"
+  },
+  {
+    "tool": "log-page-proof",
+    "repo": "https://github.com/flipcyde101/log-page-proof",
+    "commit": "cbc6efd4817ba15ca2e677e7da0d9a4320bdf992"
+  },
+  {
+    "tool": "pack-entry-reach",
+    "repo": "https://github.com/flipcyde101/pack-entry-reach",
+    "commit": "50006f913ed7c8c27c08a1ec171caa0dd27bdf9c"
+  },
+  {
+    "tool": "readme-rehearsal",
+    "repo": "https://github.com/flipcyde101/readme-rehearsal",
+    "commit": "936f2007bd3e1e19ef87cd3441c600effd446aad",
+    "factory": {
+      "monorepo": "dev-toolkit-expansion-60",
+      "branch": "work/factory-rehearsal-delivery-proofs-20261128",
+      "commit": "e022125f38d214702ac690da8639407f924a0f18",
+      "note": "local monorepo branch; not on GitHub"
+    }
+  },
+  {
+    "tool": "runtime-floor-proof",
+    "repo": "https://github.com/flipcyde101/runtime-floor-proof",
+    "commit": "d6dbc31b6345ec55696d212d5ba034b48c7c4e8e"
+  },
+  {
+    "tool": "test-collection-receipt",
+    "repo": "https://github.com/flipcyde101/test-collection-receipt",
+    "commit": "aeb4ecb1e032d0ad735c82aa0d287ada842469c3"
+  },
+  {
+    "tool": "test-matrix-picker",
+    "repo": "https://github.com/flipcyde101/test-matrix-picker",
+    "commit": "8e9e04fd4c1c7ffc3897511163b4a5350797407a"
+  }
+]

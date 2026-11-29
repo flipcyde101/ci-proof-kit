@@ -1,0 +1,14 @@
+{
+  "name": "dependency-artifact-shape",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare supported package manifest fields against normalized metadata from a supplied artifact.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/dependency-artifact-shape.test.mjs\""
+  },
+  "license": "MIT"
+}

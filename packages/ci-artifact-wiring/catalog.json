@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ci-artifact-wiring",
+    "rank": 10,
+    "bottleneck": "Resolve supplied artifact producers and consumers by job and matrix cell.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Resolve supplied artifact producers and consumers by job and matrix cell."
+  }
+]
