@@ -1,13 +1,21 @@
-# ci-proof-kit
+![ci-proof-kit by CydeWork Labs. Check what CI proved.](docs/cover.webp)
 
-Local CLI tools that check whether test and CI evidence really proves a claim: exact revisions, first failures, test totals, artifacts and budgets. 21 tools behind one command; everything runs locally on Node 24.
+**Did the full suite pass on the exact commit you are about to merge?** A green check can cover a subset of tests or a different revision. The 21 local tools in ci-proof-kit help you check the revision, scope, failures, counts, artifacts and budgets behind a CI report.
+
+## Check a sample pull request
+
+Run the included example with Node 24.
 
 ```bash
 git clone https://github.com/flipcyde101/ci-proof-kit.git
 cd ci-proof-kit
 npm install
-node bin/ci-proof-kit.mjs --list
+node bin/ci-proof-kit.mjs evidencefit --input packages/evidencefit/fixtures/ci.json
 ```
+
+Find `unit-both` in the JSON output. The result is `ESTABLISHED` because `cloud-build:cb1` and `github-actions:a1` cover the required tests on the matching revision. Another passing run, `github-actions:a5`, ran only three selected tests. It cannot support the full-suite claim.
+
+[Inspect the synthetic inputs](packages/evidencefit/fixtures/ci.json) or run `node bin/ci-proof-kit.mjs --list` to see the other checks.
 
 Run any tool as `node bin/ci-proof-kit.mjs <tool> [args]`, or `npm link` once to get a global `ci-proof-kit` command. Each tool also supports `--help`.
 
